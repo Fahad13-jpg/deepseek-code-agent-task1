@@ -6,6 +6,8 @@ A Windows desktop agent that reads architecture documents and UML diagrams and w
 
 **[Watch the video demo](https://youtu.be/BUVssftMS9o)**
 
+![Main menu of Space Fractions, the desktop game the agent generated](screenshots/space-fractions-menu.png)
+
 ## Result
 
 From one architecture document and 13 PlantUML diagrams, the agent generated **Space Fractions**, a playable desktop game, in 13 model turns.
